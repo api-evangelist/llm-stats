@@ -64,5 +64,169 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LLM Stats is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://llm-stats.com
+LLM Stats (llm-stats.com) is an independent AI leaderboard and benchmarking hub, built by the ZeroEval team (Y Combinator-backed), that ranks large language and image/video models by intelligence, speed and price using a composite LLM Stats Score, source-verified benchmark results, provider pricing and observed speed. It publishes an LLM data API, served over REST and a remote MCP server, that exposes model metadata, benchmark scores, rankings and pricing, with a free Community plan and paid plans, alongside arenas, model comparisons, AI news and a Python SDK documented at docs.llm-stats.com.
+
+**Areas:** Company · AI · Large Language Models · Benchmarks · Leaderboards · Model Evaluation · Pricing Data · MCP
+
+## LLM Stats on APIs.io
+
+Everything profiled for LLM Stats is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/llm-stats/](https://apis.io/providers/llm-stats/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [LLM Stats Account API](https://apis.io/apis/llm-stats/llm-stats-account-api/) — The Account API from LLM Stats, for account.
+- [LLM Stats Benchmarks API](https://apis.io/apis/llm-stats/llm-stats-benchmarks-api/) — The Benchmarks API from LLM Stats, for benchmarks.
+- [LLM Stats Changes API](https://apis.io/apis/llm-stats/llm-stats-changes-api/) — The Changes API from LLM Stats, for changes.
+- [LLM Stats Models API](https://apis.io/apis/llm-stats/llm-stats-models-api/) — The Models API from LLM Stats, for models.
+- [LLM Stats Rankings API](https://apis.io/apis/llm-stats/llm-stats-rankings-api/) — The Rankings API from LLM Stats, for rankings.
+- [LLM Stats Scores API](https://apis.io/apis/llm-stats/llm-stats-scores-api/) — The Scores API from LLM Stats, for scores.
+- [LLM Stats Snapshots API](https://apis.io/apis/llm-stats/llm-stats-snapshots-api/) — The Snapshots API from LLM Stats, for snapshots.
+- [LLM Stats Updates API](https://apis.io/apis/llm-stats/llm-stats-updates-api/) — The Updates API from LLM Stats, for updates.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [LLM Stats Agentic Access](https://apis.io/agentic-access/llm-stats/llm-stats-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ChangesResponse](https://apis.io/schemas/llm-stats/llm-stats-changes-response/)
+- [ModelDetail](https://apis.io/schemas/llm-stats/llm-stats-model-detail/)
+- [ModelHistoryResponse](https://apis.io/schemas/llm-stats/llm-stats-model-history-response/)
+- [RankingsHistoryResponse](https://apis.io/schemas/llm-stats/llm-stats-rankings-history-response/)
+- [RankingsResponse](https://apis.io/schemas/llm-stats/llm-stats-rankings-response/)
+- [SnapshotDownloadResponse](https://apis.io/schemas/llm-stats/llm-stats-snapshot-download-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Llm Stats Context](https://apis.io/jsonld/llm-stats/llm-stats-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [LLM Stats Openapi Overlay](https://apis.io/overlays/llm-stats/llm-stats-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LLM Stats API Rules](https://apis.io/rules/llm-stats/llm-stats-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LLM Stats Authentication](https://apis.io/security/llm-stats/llm-stats-authentication/)
+- [LLM Stats Domain Security](https://apis.io/security/llm-stats/llm-stats-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LLM Stats Plans Pricing](https://apis.io/plans/llm-stats/llm-stats-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [LLM Stats Rate Limits](https://apis.io/rate-limits/llm-stats/llm-stats-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://llm-stats.com)
+- [Documentation](https://docs.llm-stats.com/)
+- [Getting started](https://docs.llm-stats.com/quickstart)
+- [API reference](https://docs.llm-stats.com/api-reference/introduction)
+- [Pricing](https://docs.llm-stats.com/api-reference/plans-and-quotas)
+- [Support](https://llm-stats.com/contact)
+- [Blog](https://llm-stats.com/blog)
+- [Terms of service](https://llm-stats.com/legal/terms-of-service)
+- [Privacy policy](https://llm-stats.com/legal/privacy-policy)
+- [GitHub](https://github.com/zeroeval)
+
+## API Evangelist rating
+
+**Kin Score 56.0** — strong · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 55.9 |
+| Contract governance | 22.0 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 73.8 |
+| Access clarity | 51.1 |
+
+**Agent readiness 56.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | full |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | identity |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 17.4** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/llm-stats/](https://apis.io/providers/llm-stats/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LLM Stats: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/llm-stats/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
